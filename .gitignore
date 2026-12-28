@@ -1,0 +1,36 @@
+# Local data and run outputs
+data/
+runs/
+checkpoints/
+weights/
+logs/
+wandb/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.npy
+*.npz
+*.zip
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+!assets/*.jpg
+
+# Machine-specific settings
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

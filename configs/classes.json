@@ -1,0 +1,46 @@
+{
+  "tank": {
+    "trigger": "ohwx tank",
+    "class_prompt": "a tank",
+    "prior_prompts": [
+      "a tank",
+      "a military tank",
+      "an armored tank",
+      "a combat tank"
+    ],
+    "negative": "blurry, low quality, distorted, deformed, ugly, bad anatomy, multiple barrels, two guns, double barrel, multiple turrets, extra parts, cartoon, anime, painting, drawing, sketch, illustration, watermark, text, logo, signature"
+  },
+  "apc": {
+    "trigger": "ohwx_apc armored personnel carrier",
+    "class_prompt": "an armored personnel carrier",
+    "prior_prompts": [
+      "an armored personnel carrier",
+      "a BTR-80 armored vehicle",
+      "a BTR-82A military vehicle",
+      "an APC combat vehicle"
+    ],
+    "negative": "blurry, low quality, distorted, deformed, ugly, bad anatomy, cartoon, anime, painting, drawing, sketch, illustration, watermark, text, logo, signature, multiple people"
+  },
+  "soldier": {
+    "trigger": "ohwx_soldier military soldier infantry combat soldier",
+    "class_prompt": "a soldier",
+    "prior_prompts": [
+      "a soldier",
+      "a military soldier",
+      "an infantry soldier",
+      "a combat soldier"
+    ],
+    "negative": "blurry, low quality, distorted, deformed, ugly, bad anatomy, cartoon, anime, painting, drawing, sketch, illustration, watermark, text, logo, signature, multiple people"
+  },
+  "military_vehicle": {
+    "trigger": "ohwx_mvehicle old worn damaged Ural-375 6x6 cargo truck",
+    "class_prompt": "a military truck",
+    "prior_prompts": [
+      "a military truck",
+      "a military cargo truck",
+      "an armored truck",
+      "a combat truck"
+    ],
+    "negative": "blurry, low quality, distorted, deformed, ugly, bad anatomy, cartoon, anime, painting, drawing, sketch, illustration, watermark, text, logo, signature, multiple vehicles"
+  }
+}
