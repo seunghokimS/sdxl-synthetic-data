@@ -14,7 +14,18 @@ SDXL에 DreamBooth와 LoRA를 적용해 탱크·장갑차·군인·군용차량�
 | ---: | ---: | ---: | ---: | ---: |
 | 4개 클래스 × 1,000장 | 2,145장 | 100.87 | 0.427 | 0.127 |
 
-[학습 코드](synthesis/train.py) · [LoRA 구현](synthesis/lora.py) · [이미지 생성](synthesis/generate.py) · [실험 기록과 한계](docs/experiments.md) · [실행 방법](docs/usage.md)
+[공통 학습 코드](synthesis/train.py) · [LoRA 구현](synthesis/lora.py) · [공통 생성 코드](synthesis/generate.py) · [실험 기록과 한계](docs/experiments.md) · [실행 방법](docs/usage.md)
+
+## 클래스별 연구 코드
+
+| 클래스 | 학습 코드 | 이미지 생성 코드 |
+| --- | --- | --- |
+| 탱크 · Tank | [train_tank.py](original_experiments/tank/train_tank.py) | [generate_tank.py](original_experiments/tank/generate_tank.py) |
+| 장갑차 · APC | [train_apc.py](original_experiments/apc/train_apc.py) | [generate_apc.py](original_experiments/apc/generate_apc.py) |
+| 군인 · Soldier | [train_soldier.py](original_experiments/soldier/train_soldier.py) | [generate_soldier.py](original_experiments/soldier/generate_soldier.py) |
+| 군용차량 · Military Vehicle | [train_military_vehicle.py](original_experiments/military_vehicle/train_military_vehicle.py) | [generate_military_vehicle.py](original_experiments/military_vehicle/generate_military_vehicle.py) |
+
+군인 학습 코드는 `train_soldier_3.py` 실험 버전입니다. 군인 생성 코드는 별도 실험인 `train_soldier_4_1.py`의 체크포인트를 사용합니다. [클래스별 실험 기록 보기](docs/experiments.md#클래스별-생성-기록)
 
 ## 어떻게 만들었나
 
